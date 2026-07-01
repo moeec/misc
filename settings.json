@@ -1,0 +1,34 @@
+{
+  "env": {
+    "OLLAMA_API_KEY": "ollama"
+  },
+  "model": {
+    "name": "qwen3.6:35b"
+  },
+  "modelProviders": {
+    "openai": [
+      {
+        "baseUrl": "http://127.0.0.1:11434/v1",
+        "envKey": "OLLAMA_API_KEY",
+        "id": "qwen3.6:35b",
+        "name": "qwen3.6:35b (Ollama)",
+        "generationConfig": {
+        "timeout": 60000,
+        "contextWindowSize": 128000,
+        "samplingParams": {
+          "temperature": 0.2,
+          "top_p": 0.8,
+          "max_tokens": 18000
+        }
+       }
+      }
+    ]
+  },
+  "security": {
+    "auth": {
+      "baseUrl": "http://127.0.0.1:11434/v1",
+      "selectedType": "openai"
+    }
+  },
+  "$version": 4
+}
